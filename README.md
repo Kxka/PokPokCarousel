@@ -11,5 +11,5 @@
 5. dot button sometimes only show one button, force reload dot button after video loads
 
 # Dependencies
-www.embla-carousel.com/
-vite
+1. www.embla-carousel.com/
+2. vite
